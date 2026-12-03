@@ -6,72 +6,69 @@ Building Computer Vision, Autonomous Intelligence, and Embodied Devices—taking
 <br />
 
 <div align="center">
-  <img src="https://jsdelivr.net" width="42" height="42" alt="Python" />
+  <img src="Python.png" width="42" height="42" alt="Python" />
   &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="PyTorch" />
+  <img src="C++%20(CPlusPlus).png" width="42" height="42" alt="C++" />
   &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="OpenCV" />
+  <img src="PyTorch.png" width="42" height="42" alt="PyTorch" />
   &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="ROS 2" />
+  <img src="TensorFlow.png" width="42" height="42" alt="TensorFlow" />
   &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="FastAPI" />
+  <img src="OpenCV.png" width="42" height="42" alt="OpenCV" />
   &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="PostgreSQL" />
+  <img src="Gazebo.png" width="42" height="42" alt="Gazebo" />
   &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="MySQL" />
+  <img src="Raspberry%20Pi.png" width="42" height="42" alt="Raspberry Pi" />
   &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="Docker" />
-  &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="AWS" />
-  &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="Linux" />
-  &nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="42" height="42" alt="Git" />
+  <img src="FastAPI.png" width="42" height="42" alt="FastAPI" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://jsdelivr.net" width="38" height="38" alt="NumPy" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://jsdelivr.net" width="38" height="38" alt="Pandas" />
-  &nbsp;&nbsp;&nbsp;
-  <img height="38" src="https://wikimedia.org" alt="Power BI" />
+  <img src="PostgresSQL.png" width="42" height="42" alt="PostgreSQL" />
+  &nbsp;&nbsp;
+  <img src="Docker.png" width="42" height="42" alt="Docker" />
+  &nbsp;&nbsp;
+  <img src="Linux.png" width="42" height="42" alt="Linux" />
+  &nbsp;&nbsp;
+  <img src="Git.png" width="42" height="42" alt="Git" />
+  &nbsp;&nbsp;
+  <img src="Jupyter.png" width="42" height="42" alt="Jupyter" />
+  &nbsp;&nbsp;
+  <img src="scikit-learn.png" width="42" height="42" alt="Scikit-Learn" />
+  &nbsp;&nbsp;
+  <img src="Pandas.png" width="42" height="42" alt="Pandas" />
+  &nbsp;&nbsp;
+  <img src="NumPy.png" width="42" height="42" alt="NumPy" />
+  &nbsp;&nbsp;
+  <img src="Matplotlib.png" width="42" height="42" alt="Matplotlib" />
 </div>
 
 <br />
 
 <div align="center">
-  <a href="https://sidflowsai.com" target="_blank">
-    <img src="https://shields.io" alt="Website" />
-  </a>
   <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
+    <img src="LinkedIn.png" width="32" height="32" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://x.com" target="_blank">
-    <img src="https://shields.io" alt="X / Twitter" />
+    <img src="Twitter.png" width="32" height="32" alt="X / Twitter" />
   </a>
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://shields.io" alt="Instagram" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://reddit.com" target="_blank">
-    <img src="https://shields.io" alt="Reddit" />
-  </a>
-  <a href="mailto:sidtag22@gmail.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://github.com" target="_blank">
-    <img src="https://shields.io" alt="GitHub" />
+    <img src="GitHub.png" width="32" height="32" alt="GitHub" />
   </a>
+  &nbsp;&nbsp;&nbsp;
+  🌐 <a href="https://sidflowsai.com" target="_blank"><strong>Website</strong></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  ✉️ <a href="mailto:sidtag22@gmail.com"><strong>Email</strong></a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://shields.io" alt="Open to Opportunities" />
+  <strong>🟢 Open to Opportunities · Research Collaborations · Embodied AI & Robotics</strong>
 </div>
 
 <br />
@@ -86,7 +83,7 @@ Building Computer Vision, Autonomous Intelligence, and Embodied Devices—taking
 
 I engineer intelligent systems from the ground up—combining **Computer Vision, Deep Learning, and Robotics** with scalable backend infrastructure. My current focus is on **Autonomous Intelligence and Embodied AI**, building software and physical devices that can perceive, understand, and act in the real world.
 
-On the systems side, I design clean schemas, APIs, and production deployments using **Python, FastAPI, PostgreSQL, Docker, and AWS**. On the intelligence side, I train neural architectures, build real-time vision pipelines, and integrate perception with robotics workflows.
+On the systems side, I design clean schemas, APIs, and production deployments using **Python, FastAPI, PostgreSQL, Docker, and Linux**. On the intelligence side, I train neural architectures, build real-time vision pipelines, and integrate perception with robotics workflows using **ROS 2, Gazebo, and Raspberry Pi**.
 
 Beyond code, I approach technology with an entrepreneurial lens—studying **finance, business operations, and how products reach and serve real markets**. Using **SQL, Power BI, and Tableau**, I translate raw data into clear decisions.
 
@@ -96,11 +93,13 @@ I'm early, and I know it. But I'm playing a long game and building for the futur
 
 ### Tech Stack & Toolkit
 
-* **Computer Vision & Robotics:** OpenCV, YOLO, MediaPipe, ROS 2
-* **Deep Learning & AI:** PyTorch, CNNs, Vision Transformers (ViTs), RNNs/LSTMs, Custom Model & Data Training
-* **Machine Learning:** XGBoost, Random Forests, Regression, Decision Trees, SVM, K-Means, PCA
-* **Backend & Infrastructure:** Python, FastAPI, SQLAlchemy, PostgreSQL, MySQL, Linux, Docker, AWS, Git
-* **Data & Analytics:** Power BI, Tableau, Matplotlib, Pandas, NumPy
+| Domain | Technologies & Frameworks |
+| :--- | :--- |
+| **Computer Vision & Robotics** | `OpenCV` · `YOLO` · `MediaPipe` · `ROS 2` · `Gazebo` · `Raspberry Pi` |
+| **Deep Learning & AI** | `PyTorch` · `TensorFlow` · `CNNs` · `Vision Transformers (ViTs)` · `RNNs/LSTMs` · `Custom Model Training` |
+| **Machine Learning** | `Scikit-Learn` · `XGBoost` · `Random Forests` · `Regression` · `Decision Trees` · `SVM` · `K-Means` · `PCA` |
+| **Backend & Systems** | `Python` · `C++` · `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `MySQL` · `Linux` · `Docker` · `AWS` · `Git` |
+| **Data & Analytics** | `Power BI` · `Tableau` · `Matplotlib` · `Pandas` · `NumPy` · `Jupyter` |
 
 ---
 
