@@ -1,6 +1,7 @@
 # Hey! I'm Siddhartha Srivastava
 
-**Software Architect · Backend Engineer · Ambitious Entrepreneur**   I design systems that stay simple as they grow  APIs, data layers, and the infrastructure underneath.
+**AI & Computer Vision Engineer · Backend Architect · Ambitious Entrepreneur**  
+Building Computer Vision, Autonomous Intelligence, and Embodied Devices—taking ideas from data training and deep learning models to real-time robotics and scalable systems.
 
 <div align="center">
   <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Siddharthasrivastav&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
@@ -10,7 +11,7 @@
 <br />
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,postgres,mysql,docker,aws,linux,git&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev" alt="Tech stack" />
 </div>
 
 <div align="center">
@@ -62,81 +63,30 @@
 
 ---
 
+### About Me
 
-### About me
+I engineer intelligent systems from the ground up—combining **Computer Vision, Deep Learning, and Robotics** with scalable backend infrastructure. My current focus is on **Autonomous Intelligence and Embodied AI**, building software and physical devices that can perceive, understand, and act in the real world.
 
-I build backend systems for a living and I like the unglamorous parts of it  sane schemas,
-clear boundaries, deploys that surprise nobody. Mostly **Python** on the server, **PostgreSQL**
-underneath, **Docker** and **AWS** to ship it. If a task repeats, I'd rather write something
-that does it for me.
+On the systems side, I design clean schemas, APIs, and production deployments using **Python, FastAPI, PostgreSQL, Docker, and AWS**. On the intelligence side, I train neural architectures, build real-time vision pipelines, and integrate perception with robotics workflows.
 
-But engineering is only half of what I'm chasing.
+Beyond code, I approach technology with an entrepreneurial lens—studying **finance, business operations, and how products reach and serve real markets**. Using **SQL, Power BI, and Tableau**, I translate raw data into clear decisions.
 
-I'm teaching myself the business side with the same seriousness I gave the technical one 
-**marketing, finance, how markets actually move, import/export, and the mechanics of building
-a company from nothing.** I read about it, I ask questions about it, and I keep pulling on the
-thread. My data work sits right on that seam: **SQL, Power BI and Tableau** are how I turn a
-messy business question into a number someone can act on.
+I'm early, and I know it. But I'm playing a long game and building for the future.
 
-What I'm after is the whole machine, not one gear in it. How the product gets built, how it
-reaches people, how it makes money, how it survives a bad quarter. I don't want to be handed
-the spec I want to be the one who spotted the opening, built the thing, and carried it to
-market.
+---
 
-Right now that's **Altnyx**. Everything I learn goes straight into it.
+### Tech Stack & Toolkit
 
-I'm early, and I know it. But I'm playing a long game and I'm not in a hurry to be comfortable.
+* **Computer Vision & Robotics:** OpenCV, YOLO, MediaPipe, ROS 2
+* **Deep Learning & AI:** PyTorch, CNNs, Vision Transformers (ViTs), RNNs/LSTMs, Custom Model & Data Training
+* **Machine Learning:** XGBoost, Random Forests, Regression, Decision Trees, SVM, K-Means, PCA
+* **Backend & Infrastructure:** Python, FastAPI, SQLAlchemy, PostgreSQL, MySQL, Linux, Docker, AWS, Git
+* **Data & Analytics:** Power BI, Tableau, Matplotlib, Pandas, NumPy
 
-### What I'm building
+---
 
-Currently building **Altnyx**.
+### What I'm Building & Writing
 
-<!--
-  NOTES FOR YOU — delete this block once you're happy with the README.
-
-  1. EMAIL: you sent "letsmailsiddhartha.com" — that has no @ in it, so it
-     isn't a valid address. I used sidtag22@gmail.com (the one already public
-     on your GitHub profile) as a stand-in. Send me the real one and swap the
-     mailto: link in the EMAIL badge above.
-
-  1b. WEBSITE: sidflowsai.com has no DNS record right now — the domain does not
-     resolve, so the WEBSITE badge is a dead link today. I left the badge in
-     because you'll presumably point the domain somewhere soon; delete that
-     <a> block if not.
-
-  2. WHATSAPP: I deliberately left this OFF. Adding it would publish your
-     personal mobile number (+91 6389767109) on a public page that scrapers
-     crawl constantly — expect spam calls and WhatsApp junk. If you still want
-     it, paste this in next to the other badges:
-
-       <a href="https://wa.me/916389767109" target="_blank">
-         <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-       </a>
-
-     Safer alternative: a WhatsApp Business number, or just let people reach
-     you by email first.
-
-  3. ALTNYX: once it's public, link the name to its site or repo, e.g.
-     Currently building **[Altnyx](https://github.com/you/altnyx)**.
-
-  3b. POWER BI / TABLEAU: these load from Wikimedia Commons, which is the only
-     reliable free host that still carries them — Simple Icons (what shields.io
-     uses), Devicon and skillicons have all dropped both brands, so every icon
-     URL from those 404s. Note Tableau is only available as a wide wordmark,
-     not a square mark, which is why the two are sized differently. The Tableau
-     PNG also has a light-gray background rather than transparency.
-
-  4. THE GIF: coding-night.gif must be committed to this repo alongside
-     README.md — the <img src="coding-night.gif"> is a relative path and will
-     be a broken image until you upload the file. Drag it into the repo the
-     same way you would any file.
-
-  5. STATS CARDS: these use a community-run mirror
-     (github-readme-stats-sigma-five.vercel.app) because the official
-     github-readme-stats.vercel.app deployment is currently paused and returns
-     503. If the cards ever break, host your own copy in ~5 minutes:
-       - Fork https://github.com/anuraghazra/github-readme-stats
-       - Import the fork at https://vercel.com/new
-       - Add an env var PAT_1 = a GitHub personal access token (no scopes needed)
-       - Deploy, then replace the mirror hostname in this file with yours
--->
+* **Altnyx:** Engineering scalable enterprise backend architecture and intelligent operational systems.
+* **Deep Learning Lab:** Building hands-on Computer Vision and Neural Network implementations from scratch.
+* **Sid’s Vision Lab:** Writing technical breakdowns and research notes on AI, Deep Learning, Data Science, and Robotics on LinkedIn.
