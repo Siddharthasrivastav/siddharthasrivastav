@@ -3,24 +3,40 @@
 **AI & Computer Vision Engineer · Backend Architect · Ambitious Entrepreneur**  
 Building Computer Vision, Autonomous Intelligence, and Embodied Devices—taking ideas from data training and deep learning models to real-time robotics and scalable systems.
 
+<br />
+
 <div align="center">
-  <img height="165" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="165" src="https://vercel.app" alt="Most Used Languages" />
+  <img src="https://jsdelivr.net" width="42" height="42" alt="Python" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="PyTorch" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="OpenCV" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="ROS 2" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="FastAPI" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="PostgreSQL" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="MySQL" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="Docker" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="AWS" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="Linux" />
+  &nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="42" height="42" alt="Git" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://skillicons.dev" alt="Tech stack" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://shields.io" alt="ROS 2" />
-  <img src="https://shields.io" alt="YOLO" />
-  <img src="https://shields.io" alt="Power BI" />
-  <img src="https://shields.io" alt="Tableau" />
+  <img src="https://jsdelivr.net" width="38" height="38" alt="NumPy" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="38" height="38" alt="Pandas" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="38" src="https://wikimedia.org" alt="Power BI" />
 </div>
 
 <br />
