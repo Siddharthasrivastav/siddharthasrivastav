@@ -68,7 +68,7 @@ Building Computer Vision, Autonomous Intelligence, and Embodied Devices—taking
 <br />
 
 <div align="center">
-  <strong>🟢 Open to Opportunities · Research Collaborations · Embodied AI & Robotics</strong>
+  <strong>🟢 Building Altnyx · Research Collaborations · Embodied AI & Robotics</strong>
 </div>
 
 <br />
